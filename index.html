@@ -195,8 +195,19 @@ html[data-lang="en"] .story p{line-height:1.45;max-width:24em}
 .reviews .btn:hover{background:var(--blue-deep)}
 .reviews .small{font-size:.95rem;opacity:.8}
 .reviews .hp{position:absolute;left:-9999px}
+.reviews .said{list-style:none;margin:0 0 1rem;padding:0}
+.reviews .said li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem;margin:0 0 .8rem}
+.reviews .stars{color:#b7791f;letter-spacing:.1em}
+.reviews .said p{margin:.35rem 0 0}
 </style>
 <section class="reviews" aria-labelledby="reviews-h">
+  <h2><span lang="bn">গুগলে যা রেটিং পেয়েছি</span><span lang="en">What people said on Google</span></h2>
+  <ul class="said">
+    <li><strong>Apratim Chakrabarti</strong><br><span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span><p lang="en">Tea and toastes are awesome...!!!</p></li>
+    <li><strong>Dipendu Sadhukhan</strong><br><span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span></li>
+    <li><strong>Mandira Pal</strong><br><span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span></li>
+  </ul>
+  <p class="small" style="margin:0 0 3rem"><a href="https://www.google.com/maps?cid=9238045562387780805" target="_blank" rel="noopener"><span lang="bn">গুগল ম্যাপে দেখুন</span><span lang="en">See them on Google Maps</span></a></p>
   <h2 id="reviews-h"><span lang="bn">কেমন লাগল, লিখে জানান</span><span lang="en">Tell us about your visit</span></h2>
   <form name="review" method="POST" data-netlify="true" netlify-honeypot="website">
     <input type="hidden" name="form-name" value="review">
